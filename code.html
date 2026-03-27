@@ -1,0 +1,680 @@
+<html class="light scroll-smooth" lang="en"><head></head><body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">```html
+
+
+    <meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary": "#ffffff",
+              "tertiary": "#6f5b3c",
+              "on-tertiary-container": "#665234",
+              "on-surface-variant": "#4f4632",
+              "outline-variant": "#d4c5ab",
+              "secondary-fixed": "#d1e4fb",
+              "on-error-container": "#93000a",
+              "primary": "#785900",
+              "on-primary-container": "#6d5100",
+              "on-surface": "#181c20",
+              "inverse-primary": "#fabd00",
+              "on-primary-fixed-variant": "#5b4300",
+              "surface-container": "#ebeef3",
+              "on-secondary-container": "#526478",
+              "surface": "#f7f9ff",
+              "on-secondary-fixed-variant": "#36485b",
+              "background": "#f7f9ff",
+              "surface-tint": "#785900",
+              "on-tertiary-fixed-variant": "#564427",
+              "on-secondary-fixed": "#091d2e",
+              "surface-container-high": "#e5e8ee",
+              "secondary": "#4e6073",
+              "primary-container": "#ffc107",
+              "on-tertiary-fixed": "#271902",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#fabd00",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#e2c7a1",
+              "surface-variant": "#e0e3e8",
+              "tertiary-fixed": "#fbdeb7",
+              "surface-dim": "#d7dadf",
+              "on-primary-fixed": "#261a00",
+              "on-primary": "#ffffff",
+              "surface-container-low": "#f1f4f9",
+              "outline": "#827660",
+              "primary-fixed": "#ffdf9e",
+              "tertiary-fixed-dim": "#ddc39d",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-bright": "#f7f9ff",
+              "secondary-fixed-dim": "#b5c8df",
+              "on-background": "#181c20",
+              "surface-container-highest": "#e0e3e8",
+              "inverse-surface": "#2d3135",
+              "inverse-on-surface": "#eef1f6",
+              "secondary-container": "#cfe2f9"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Space Grotesk"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .bio-digital-gradient {
+            background: linear-gradient(135deg, #785900 0%, #ffc107 100%);
+        }
+        .reveal-on-hover .hover-content {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal-on-hover:hover .hover-content {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .image-zoom:hover img {
+            transform: scale(1.05);
+        }
+        /* Mobile Menu Transitions */
+        #mobile-menu {
+            transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+        }
+        #mobile-menu.hidden {
+            display: none;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        #mobile-menu.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/90 dark:bg-zinc-950/90 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-6 md:px-8 py-4 md:py-6 max-w-[1920px] mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-50 font-headline">BAWEFA</div>
+<!-- Desktop Menu -->
+<div class="hidden lg:flex items-center gap-12">
+<a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-amber-700 dark:text-amber-400 font-bold border-b-2 border-amber-600" href="#">Atelier</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#about">About</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#services">Services</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#portfolio">Portfolio</a>
+<a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4 md:gap-6">
+<button class="text-zinc-900 dark:text-zinc-50 hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<!-- Hamburger Menu Button -->
+<button class="lg:hidden text-zinc-900 dark:text-zinc-50 hover:opacity-80 transition-opacity duration-300" id="menu-toggle">
+<span class="material-symbols-outlined" data-icon="menu" id="menu-icon">menu</span>
+</button>
+<button class="hidden lg:block text-zinc-900 dark:text-zinc-50 hover:opacity-80 transition-opacity duration-300">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</div>
+<!-- Mobile Dropdown Menu -->
+<div class="hidden lg:hidden bg-white dark:bg-zinc-950 border-t border-zinc-100 dark:border-zinc-800 shadow-xl overflow-hidden" id="mobile-menu">
+<div class="flex flex-col p-6 space-y-4">
+<a class="mobile-nav-link font-['Space_Grotesk'] tracking-tight text-sm uppercase text-amber-700 dark:text-amber-400 font-bold" href="#">Atelier</a>
+<a class="mobile-nav-link font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#about">About</a>
+<a class="mobile-nav-link font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#services">Services</a>
+<a class="mobile-nav-link font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#portfolio">Portfolio</a>
+<a class="mobile-nav-link font-['Space_Grotesk'] tracking-tight text-sm uppercase text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#contact">Contact</a>
+</div>
+</div>
+<div class="bg-zinc-100 dark:bg-zinc-800 h-[1px] opacity-20"></div>
+</nav>
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const navLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function toggleMenu() {
+            const isOpen = mobileMenu.classList.contains('active');
+            
+            if (isOpen) {
+                mobileMenu.classList.remove('active');
+                mobileMenu.classList.add('hidden');
+                menuIcon.textContent = 'menu';
+            } else {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('active');
+                menuIcon.textContent = 'close';
+            }
+        }
+
+        menuToggle.addEventListener('click', toggleMenu);
+
+        // Close menu when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                mobileMenu.classList.add('hidden');
+                menuIcon.textContent = 'menu';
+            });
+        });
+
+        // Close menu on click outside
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !mobileMenu.contains(e.target) && mobileMenu.classList.contains('active')) {
+                toggleMenu();
+            }
+        });
+    });
+</script>
+<!-- Hero Section -->
+<main class="relative min-h-screen flex flex-col justify-center overflow-hidden">
+<!-- Immersive Background -->
+<div class="absolute inset-0 z-0">
+<img alt="" class="w-full h-full object-cover transition-transform duration-[2000ms] hover:scale-110" data-alt="Luxurious minimalist interior with a sculptural wooden table and soft organic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9YazOgVix54vwrJTivvcW2RRQuIpwSNYTMCU5fuAr6XUgKSvW_0YgAT22hM9YBzW-EPPPB-Xh30IPnUUHRGzd-5-pnM4ZEVCWGel3eUhCUapH4n5B3xgN5z2LaFgEnKqRYy28gx_Md2VmxcYIa5TGmU7MqirO6MLV5B_7ee4XA_64t0wh0zZOgc9TsPON-AR4dM0Jk2D3YX_xvxsJd2w-_ROeiBA5EjevH8E2TWqGmpLo6sfqtfXsv26agX0IBmrSjfADvjMYvJ2D"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/70 to-transparent"></div>
+<div class="absolute top-0 right-0 w-1/2 h-full bg-primary/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+</div>
+<!-- Content Shell -->
+<div class="relative z-10 px-8 md:px-24 max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 py-32">
+<!-- Hero Typography Block -->
+<div class="lg:col-span-8 flex flex-col items-start gap-10">
+<div class="space-y-4 group">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-semibold inline-block transition-transform duration-500 group-hover:translate-x-2">Volume I: Materiality</span>
+<h1 class="font-headline text-6xl md:text-8xl font-bold tracking-tighter leading-[0.9] text-on-surface">
+                    Transforming Materials,<br/>
+<span class="text-secondary italic font-light hover:text-primary transition-colors duration-500 cursor-default">Elevating Spaces</span>
+</h1>
+</div>
+<!-- Mission & Sub-copy -->
+<div class="max-w-xl space-y-8">
+<div class="relative pl-6 border-l-2 border-primary/20 hover:border-primary transition-colors duration-500">
+<h4 class="font-label text-[10px] uppercase tracking-[0.3em] text-primary font-bold mb-2">Our Mission</h4>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                        To transform raw materials into exceptional specs and structures through quality craftsmanship, innovative solutions, and a commitment to customer satisfaction.
+                    </p>
+</div>
+<!-- Core Values Row -->
+<div class="flex flex-wrap gap-x-6 gap-y-4 pt-2">
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Integrity</span>
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Quality</span>
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Customer Centricity</span>
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Teamwork</span>
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Innovation</span>
+<span class="text-[10px] font-bold tracking-[0.2em] text-primary/60 hover:text-primary uppercase transition-all duration-300 cursor-pointer hover:scale-110">Sustainability</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-6 items-center">
+<a class="bio-digital-gradient text-on-primary px-10 py-5 rounded-xl text-sm uppercase tracking-widest font-bold hover:brightness-110 hover:shadow-2xl hover:shadow-primary/40 active:scale-95 transition-all duration-500 text-center" href="#projects">
+                    Explore BAWEFA SERICES
+                </a>
+
+</div>
+</div>
+<!-- Asymmetric Detail Card + Vision Block -->
+<div class="lg:col-span-4 flex flex-col justify-end gap-12">
+<div class="bg-primary/5 border-l-4 border-primary p-8 backdrop-blur-sm transition-all duration-500 hover:bg-primary/10 hover:translate-x-2">
+<h4 class="font-label text-[10px] uppercase tracking-[0.3em] text-primary font-bold mb-3">Our Vision</h4>
+<p class="text-sm text-on-surface-variant italic leading-relaxed" style="color: black;">
+                    "To become a leading name in Kenya's construction and fabrication industry known for excellence, reliability, and sustainability practices that uplift communities and redefine the built environment."
+                </p>
+</div>
+<div class="hidden lg:block bg-surface/70 backdrop-blur-2xl p-8 rounded-xl border border-white/20 shadow-2xl shadow-secondary/5 space-y-6 group image-zoom transition-all duration-500 hover:shadow-primary/5">
+<div class="h-48 rounded-lg overflow-hidden relative">
+<img alt="" class="w-full h-full object-cover grayscale contrast-125 opacity-80 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100" data-alt="A designer lounge chair with organic curves in a gallery setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCsU2wdczNgjMKjndiDET7rcfj5g8gld6j-ylxaJHmAdFyVQWHtIihRbGdBNXtr7dFqMZ_-U8kn-HQeGTkOcywEjitAvwYbOElHUUoWe1jK_MyAS7lp0rD26gXv5V6mBUGtGFO2G2zOM4CCTrr9nqzBaCa0ZRH82ApxMfcjbkjOgifYD88GaKY7nNNFwyMHPLyM_gYo8rnJ_jSnwuib84dzR3LO58IeAOsxIBaTYVph2DKeIzJlubMvp8WwV_D5jjKPetIeqHCU3KY"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between items-center text-[10px] tracking-widest uppercase text-outline">
+<span>Spec: Lounge-01</span>
+<span>Ref: V.Atelier</span>
+</div>
+<h3 class="text-xl font-headline font-bold text-on-surface group-hover:text-primary transition-colors">Sculptural Form</h3>
+<p class="text-sm text-on-surface-variant leading-snug">
+                        Bridging ergonomic precision with organic aesthetics. Our furniture pieces are studies in functional sculpture.
+                    </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<a class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 opacity-50 hover:opacity-100 transition-opacity cursor-pointer group" href="#about">
+<span class="font-label text-[10px] uppercase tracking-[0.5em] text-on-surface-variant group-hover:text-primary">The Descent</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-primary to-transparent transition-all duration-500 group-hover:h-16"></div>
+</a>
+</main>
+<!-- About Us Section -->
+<section class="bg-surface-container-lowest py-32 px-8 md:px-24 relative overflow-hidden" id="about">
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 space-y-12">
+<div class="space-y-4">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold">Get to know our company</span>
+<h2 class="font-headline text-5xl font-bold tracking-tighter text-on-surface leading-tight">Excellence in Craftsmanship</h2>
+</div>
+<div class="space-y-6 text-on-surface-variant leading-relaxed">
+<p class="text-lg">
+                        Specializes in woodworking, metalworking, and construction, turning raw materials into refined spaces. Guided by our slogan <span class="text-primary italic font-medium">'Transforming Materials, Elevating Spaces'</span>.
+                    </p>
+<p>
+                        We combine craftsmanship, innovation, and reliability to deliver quality results. From custom builds to large-scale projects, we are committed to creating value for our clients while maintaining the highest standards, making us a trusted partner for both development and investment.
+                    </p>
+</div>
+<div class="pt-4">
+<a class="flex items-center gap-4 group" href="#history">
+<span class="font-label text-xs uppercase tracking-[0.2em] font-bold text-primary border-b border-primary/30 group-hover:border-primary transition-all pb-1">Our Full Story</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-2 transition-transform" data-icon="arrow_right_alt">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-7 grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Fine woodworking details" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Close-up of high-quality wood grain and joinery" src="https://images.unsplash.com/photo-1594235048794-fae8583a5af5?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+</div>
+<div class="space-y-4 mt-12">
+<div class="aspect-square rounded-2xl overflow-hidden shadow-xl">
+<img alt="Metalwork atelier" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="Artisanal metal fabrication in a modern studio" src="https://images.unsplash.com/photo-1565183928294-7063f23ce0f8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+</div>
+<div class="p-8 bg-primary text-on-primary rounded-2xl flex flex-col justify-end min-h-[200px]">
+<h4 class="font-headline text-3xl font-bold mb-2 italic">Kenya's Heritage</h4>
+<p class="text-sm opacity-80 uppercase tracking-widest font-bold">Modern Fabrication</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our History Section -->
+<section class="bg-surface py-32 px-8 md:px-24" id="history">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+<div class="max-w-xl">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">Milestones &amp; Vision</span>
+<h2 class="font-headline text-5xl font-bold tracking-tighter text-on-surface">Our History</h2>
+</div>
+<div class="flex flex-col items-end gap-6">
+<p class="text-on-surface-variant text-right max-w-sm text-sm">Tracing our evolution from a singular vision to a cross-sector leader in fabrication and construction.</p>
+<a class="bio-digital-gradient text-on-primary px-8 py-4 rounded-xl text-[10px] uppercase tracking-widest font-bold hover:brightness-110 transition-all shadow-lg shadow-primary/20" href="#contact">Contact Us Now</a>
+</div>
+</div>
+<!-- Architectural History Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-0 border border-outline-variant/30 rounded-2xl overflow-hidden bg-white/50 backdrop-blur-sm">
+<!-- Inception -->
+<div class="p-12 border-b md:border-b-0 md:border-r border-outline-variant/30 group hover:bg-white transition-colors duration-500">
+<span class="font-headline text-4xl font-light text-primary/20 group-hover:text-primary transition-colors block mb-12">01</span>
+<h3 class="font-headline text-2xl font-bold mb-6 text-on-surface">Inception of the Idea</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                    The vision for BAWEFA SERVICES LTD was born to transform materials and elevate spaces through expert woodworking, metalworking, and construction.
+                </p>
+</div>
+<!-- Launch -->
+<div class="p-12 border-b md:border-b-0 md:border-r border-outline-variant/30 group hover:bg-white transition-colors duration-500">
+<span class="font-headline text-4xl font-light text-primary/20 group-hover:text-primary transition-colors block mb-12">02</span>
+<h3 class="font-headline text-2xl font-bold mb-6 text-on-surface">Launch and Establishment</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                    BAWEFA SERVICES LTD officially began its operation on August, setting up its first operation and assembling a skilled team dedicated to quality and innovation.
+                </p>
+</div>
+<!-- Growth -->
+<div class="p-12 group hover:bg-white transition-colors duration-500">
+<span class="font-headline text-4xl font-light text-primary/20 group-hover:text-primary transition-colors block mb-12">03</span>
+<h3 class="font-headline text-2xl font-bold mb-6 text-on-surface">Growth and Expansion</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">
+                    BAWEFA is committed to scaling operations, adopting sustainable practices, and becoming a leader in Kenya's construction and fabrication sector.
+                </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Services Section -->
+<section class="bg-surface-container-lowest py-32 px-8 md:px-24 border-y border-outline-variant/20" id="services">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-20">
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="space-y-8">
+<div class="space-y-4">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold">Capabilities &amp; Solutions</span>
+<h2 class="font-headline text-5xl font-bold tracking-tighter text-on-surface leading-tight">Our Services</h2>
+</div>
+<p class="text-lg text-on-surface-variant leading-relaxed border-l-4 border-primary/20 pl-8">
+                        At <span class="text-on-surface font-bold">BAWEFA SERVICES LTD</span>, we transform ideas into functional and beautiful spaces through expert woodworking and metal fabrication. Our services range from custom cabinets, wardrobes, and furniture to steel doors, gates, railings, and mezzanine installations—crafted with precision and built to last.
+                    </p>
+<div class="grid grid-cols-1 gap-4 pt-4">
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">01</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Custom Woodworking</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">02</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Metal Fabrication</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">03</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Interior Fitouts</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">04</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Project Management and Consultation</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">05</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Woodworking Machinery Installation</span>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-10 h-10 rounded-full bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="text-xs font-bold">06</span>
+</div>
+<span class="font-label text-xs uppercase tracking-widest font-bold text-on-surface-variant group-hover:text-primary transition-colors">Maintenance and Repair Services</span>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7">
+<div class="relative group">
+<div class="aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl relative">
+<img alt="Craftsmanship showcase" class="w-full h-full object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000" data-alt="Artisanal workshop with modern tools and natural wood textures" src="https://images.unsplash.com/photo-1700831213938-835289ffbfa8?q=80&w=759&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent mix-blend-multiply opacity-60"></div>
+<div class="absolute bottom-12 left-12 right-12 text-white">
+<p class="font-headline text-3xl font-light italic mb-4">"Precision in every grain, strength in every weld."</p>
+<div class="h-px w-24 bg-white/40"></div>
+</div>
+</div>
+<div class="absolute -top-10 -right-10 w-48 h-48 bg-tertiary-fixed rounded-2xl -z-10 group-hover:translate-x-4 group-hover:-translate-y-4 transition-transform duration-700"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bio-Digital Synergy Section (The Atelier Collections) -->
+<section class="bg-surface py-32 px-8 md:px-24 overflow-hidden" id="portfolio">
+<div class="max-w-[1920px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end mb-24">
+<div class="md:col-span-7">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold block mb-4">The Atelier Collections</span>
+<h2 class="font-headline text-5xl font-bold tracking-tight text-on-surface mb-8">Bio-Digital Synergy</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl">
+                    We don't just "display" content; we "exhibit" it. Our workshop bridges the gap between digital fabrication and ancestral craft, manifesting in bespoke furniture and architectural details that redefine modern living and work spaces.
+                </p>
+</div>
+<div class="md:col-span-5 flex justify-end">
+<div class="font-label text-sm text-secondary flex items-center gap-6">
+<span class="font-bold">Portfolio</span>
+<div class="w-48 h-[1px] bg-outline-variant/30 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary w-2/3 transition-all duration-700"></div>
+</div>
+<button class="hover:text-primary transition-colors font-bold uppercase tracking-widest flex items-center gap-2">
+                        Scroll Gallery <span class="material-symbols-outlined text-sm">south</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Expanded Project Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- 1. The Azure Executive Pantry Suite -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="The Azure Executive Pantry Suite" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDReLnVtpr7tOK_UzI6q1EW8Dw4lS29yBcSc9wgO-djVzUlRvOJETwjN4-5g_NH2onvmkQDaUaLlYX73dKQ2M9q6P0mkzFMdyrlfdYeXlN88DWntwpGDOrBnMGBu8NDLCRDam7EiWGgVuPLRCejul_RWE7FSYURJG77VyO62dWKC9gND1IHeRtc_nzTkurJUPEekM6Ajm1PB9N9VomzeJ6iXkY7Pz0wZLBMYAjk6QFMBvPQY9E8UpwbZmonk7-zC3BVUaPiRFqU3AOG"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Azure Executive Pantry</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        High-end kitchen installation for premium environments, combining walnut textures with sleek stone.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Kitchens</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Executive</span>
+</div>
+</div>
+</div>
+<!-- 2. The Apex Modular 6-way Workstation Suite -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="The Apex Modular 6-way Workstation Suite" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2oqvugZ4vhGQXkp2Tyqs_AnPXg7gcCWIroNnsq-rKCM3XBhf7Hq5tbouWKrUdC0PmvajK5Efu0om65u5Z-u29KAArz3mY7ReSw1K72aKpR-5T13GqtLKj3pW6oO4n8sXjEpQ-JiMj5WG7_JOHh9KW4VAtlLcU6AgBfe7dfjiXv6Cd84JS1CZIgx9A5BI9sGrQu2BKBs4nxsVUClOjiViKmjZCD0hT_1aIYQjnfZJfng8ozR4PVRfVUQbFGj87Go22JtGAOh0mydJo"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Apex Modular Suite</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        Collaborative office furniture system optimized for maximum productivity and spatial efficiency.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Workspace</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Modular</span>
+</div>
+</div>
+</div>
+<!-- 3. The Vista Compact Dual-Sided Hub -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="The Vista Compact Dual-Sided Hub" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnM8L9K0P1Q2R3S4T5U6V7W8X9Y0Z1A2B3C4D5E6F7G8H9I0J1K2L3M4N5O6P7Q8R9S0T1U2V3W4X5"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Vista Compact Hub</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        Streamlined workspace solution with integrated privacy panels for focused individual or duo work.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Acoustics</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Privacy</span>
+</div>
+</div>
+</div>
+<!-- 4. The Horizon Collaboration Table -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="The Horizon Collaboration Table" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmpZpYR_BT86Uvxy4oseJR9xk1M6ky5NCcgG1xtrMd0lEkE810CDHyJUwHBkNG_A7YL3f-VXkxxatYQtqbtvsC9Cg4-BEhPvsjLA0bkvzNtEP6i4_tnjPZSa_OpYj_2FU-ymAxK2xjKhj_NARZ3knCw9S1VemAZZjoS4nILcw63UXFvSRNcZgBWwdyIC-HQdYBBAEKv-CzspD2RViUz5tNilYqFYAJQuGb8IqDNnWn11GsX1EcT1emYURt0ke-zLNX6R7IuIWp7lgr"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Horizon Meeting Table</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        Sleek meeting table designed to facilitate group interaction with integrated power management.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Collaboration</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Furniture</span>
+</div>
+</div>
+</div>
+<!-- 5. The Linear Open-Plan Suite -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="The Linear Open-Plan Suite" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMIdgQi6URDxgM1TYu5vqeyk48f81wZPSmiM0ea8yJuTspQwpyqfjNzUr8_9Vl7kJWzz7p66MBr4SBB0T4PAgIT_PI38-gR6cMV9d-R2DuJ4H6ScZgOEEqf5S4Z2x9Rou-lJMNbLsHHRq0TX0x1gplzUXX6r3knKtLz4iu7vIZOwwgtuoGdMGLHrSftzLTpMjHC9B7OVo-mhzAsHo1WFkYsabIqJ7qmSfwSSoL0PDkFMNF_RQF870WTIIQOB_SC0vXju4jBAfV_7bR"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Linear Open-Plan Suite</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        Modern, airy office configuration for larger environments, fostering flow and transparency.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Scalable</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Open Office</span>
+</div>
+</div>
+</div>
+<!-- 6. Oak Ribbed Plinth -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="Oak Ribbed Plinth" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHvfNzFZqhVDQ1WXa4E3JN_YnjPAUMbiGWlerLdcXm3LcrYh-0WPVJuydajeQxgR3oFtETEXV2w6aWugeIQAlkO0BMICXraznU2hh3Z8vnYxR-UxEsioCV3HIywYNElFxPxOEOfp7nVZi-i1ttL_gXYNFfVcaZ9CGNP4QoipFKRBwr1TaoBp0pOQWMaq_oibO1U5YB-XKtrDQw1FlLtVTFQksc3ijZ8xTLCxb2G7m19eF6e8JkOztqRBZV8F_QBxT_RKiC0Fzv60Z_"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Oak Ribbed Plinth</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        A sculptural furniture piece manifesting bespoke architectural details and raw materiality.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Bespoke</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Sculptural</span>
+</div>
+</div>
+</div>
+<!-- 7. Crescent Lounge -->
+<div class="group cursor-pointer lg:col-span-2 xl:col-span-1">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="Crescent Lounge" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF3NA8_YC_AiQPhUqCMdBj-dNRkRbs4zBpIygLJ9Ya-36gqYxBDfNEH7VZBbN5Ht1hppOyKaeNbRDQnaReznnUbldvyonJ6Rkwpua_KlN9ZO6XZF9Epf8sIaPgSqB11YKNvhKwVly8EMv-zEs-GgJygxY5XHkgi_KKOL03hJ2iVLKH0mF46eq_4yG-vid6pHXdQP06w_aDiRen-ibZXGkGESXg5trgSnd0z92JRsQ3lO2Ng_OgO4l3eEpAh52b6sGBxh9HQA45XntK"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Crescent Lounge</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        Signature seating that bridges the gap between digital fabrication and ancestral woodcraft.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Artisanal</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Heritage</span>
+</div>
+</div>
+</div>
+<!-- 8. Premium Kitchen Cabinetry -->
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] bg-surface-container-highest rounded-2xl overflow-hidden mb-8 relative image-zoom">
+<img alt="Premium Kitchen Cabinetry" class="w-full h-full object-cover transition-all duration-1000 grayscale group-hover:grayscale-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3M4N5O6P7Q8R9S0T1U2V3W4X5Y6Z7A8B9C0D1E2F3G4H5I6J7K8L9M0N1O2P3Q4R5S6T7U8V9W0X1Y2Z3A4B5"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+<span class="text-white text-[10px] tracking-[0.3em] uppercase font-bold border border-white/40 px-6 py-3 backdrop-blur-md">View Specifications</span>
+</div>
+</div>
+<div class="space-y-3 px-2">
+<div class="flex justify-between items-start">
+<h3 class="font-headline font-bold text-2xl group-hover:text-primary transition-colors">Premium Kitchens</h3>
+<span class="material-symbols-outlined text-primary text-2xl opacity-0 group-hover:opacity-100 transition-all transform group-hover:-translate-y-1 group-hover:translate-x-1" data-icon="north_east">north_east</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed opacity-80 group-hover:opacity-100 transition-opacity">
+                        High-end interior fitouts for modern culinary spaces, featuring expert joinery and premium finishes.
+                    </p>
+<div class="pt-2 border-t border-outline-variant/20 flex gap-4">
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Interior Fitouts</span>
+<span class="text-[9px] uppercase tracking-widest font-bold text-outline">Culinary Design</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Us Section -->
+<section class="bg-surface-container-low py-32 px-8 md:px-24" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+<!-- Left side: Headline & Subheadline -->
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="space-y-6">
+<span class="font-label text-xs uppercase tracking-[0.3em] text-primary font-bold">Inquiry</span>
+<h2 class="font-headline text-5xl md:text-6xl font-bold tracking-tighter text-on-surface leading-tight">CONTACT US</h2>
+<p class="text-xl text-on-surface-variant italic font-light">Get in touch for a free consultation</p>
+<div class="h-px w-24 bg-primary/30 mt-8"></div>
+</div>
+</div>
+<!-- Right side: Contact Details Grid -->
+<div class="lg:col-span-7">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-white/50 backdrop-blur-md p-10 rounded-2xl border border-outline-variant/20 shadow-sm">
+<!-- Phone -->
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<h4 class="font-label text-xs uppercase tracking-widest font-bold">Call Us</h4>
+</div>
+<p class="text-lg font-headline font-medium text-on-surface">(+254 712864546)</p>
+</div>
+<!-- Email -->
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span>
+<h4 class="font-label text-xs uppercase tracking-widest font-bold">Email Us</h4>
+</div>
+<p class="text-lg font-headline font-medium text-on-surface">info@bawefaservices.com</p>
+</div>
+<!-- Address -->
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<h4 class="font-label text-xs uppercase tracking-widest font-bold">Find Us</h4>
+</div>
+<p class="text-lg font-headline font-medium text-on-surface">Kenya, Nairobi, Donholm</p>
+</div>
+<!-- Working Hours -->
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined" data-icon="schedule">schedule</span>
+<h4 class="font-label text-xs uppercase tracking-widest font-bold">Studio Hours</h4>
+</div>
+<div class="text-sm text-on-surface-variant space-y-1">
+<p><span class="font-bold text-on-surface">Mon-Fri:</span> 8am - 6pm</p>
+<p><span class="font-bold text-on-surface">Sat:</span> 9am - 1pm</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Comprehensive Footer -->
+<footer class="bg-zinc-100 dark:bg-zinc-950 pt-24 pb-12 px-8 md:px-24">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-24">
+<!-- --></div></div></footer></body></html>
